@@ -1,0 +1,69 @@
+{
+  "name": "@elilands/termind",
+  "version": "0.1.0",
+  "description": "A terminal with long-term memory. Learns your command patterns, autocompletes workflows, and predicts contextual next commands.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "termind": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "locales"
+  ],
+  "scripts": {
+    "dev": "tsx watch src/cli.ts",
+    "build": "tsc",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src",
+    "clean": "node -e \"const fs=require('fs'); const path=require('path'); const dir='dist'; if(fs.existsSync(dir)) fs.rmSync(dir, {recursive:true});\"",
+    "prebuild": "npm run clean",
+    "postbuild": "npm run copy-locales",
+    "copy-locales": "node scripts/copy-locales.js"
+  },
+  "keywords": [
+    "terminal",
+    "command-prediction",
+    "history",
+    "workflow-automation",
+    "shell",
+    "productivity",
+    "machine-learning",
+    "cli"
+  ],
+  "author": "@elilands",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^5.3.0",
+    "i18next": "^23.7.6",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.10.6",
+    "@types/sqlite3": "^3.1.11",
+    "@typescript-eslint/eslint-plugin": "^6.17.0",
+    "@typescript-eslint/parser": "^6.17.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "vitest": "^1.1.0",
+    "@vitest/ui": "^1.1.0",
+    "@vitest/coverage-v8": "^1.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elilands/termind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/elilands/termind/issues"
+  },
+  "homepage": "https://github.com/elilands/termind#readme"
+}

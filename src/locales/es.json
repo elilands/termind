@@ -1,0 +1,61 @@
+{
+  "common": {
+    "welcome": "Bienvenido a Termind",
+    "goodbye": "Adiós",
+    "error": "Error",
+    "success": "Éxito",
+    "loading": "Cargando...",
+    "cancel": "Cancelar"
+  },
+  "cli": {
+    "title": "Termind - Terminal con Memoria a Largo Plazo",
+    "description": "Aprende tus patrones de comandos y maximiza tu productividad",
+    "usage": "Uso",
+    "commands": "Comandos",
+    "options": "Opciones",
+    "examples": "Ejemplos"
+  },
+  "commands": {
+    "learn": {
+      "name": "aprender",
+      "description": "Comienza a aprender tus patrones de comandos y autocompleta workflows",
+      "help": "Este comando monitorea tu historial y aprende tus patrones de flujo de trabajo"
+    },
+    "predict": {
+      "name": "predecir",
+      "description": "Predice el siguiente comando basándose en el contexto",
+      "help": "Analiza tus comandos recientes y sugiere el siguiente"
+    },
+    "macro": {
+      "name": "macro",
+      "description": "Graba y gestiona macros de comandos",
+      "help": "Graba secuencias complejas de comandos y reprodúcelas con parámetros dinámicos"
+    },
+    "suggest": {
+      "name": "sugerir",
+      "description": "Obtén sugerencias para optimizar tu flujo de trabajo",
+      "help": "Analiza tu .bash_history semanalmente y sugiere optimizaciones"
+    },
+    "stats": {
+      "name": "stats",
+      "description": "Ver tus estadísticas de comandos",
+      "help": "Muestra estadísticas sobre tu uso de comandos"
+    }
+  },
+  "messages": {
+    "learningStarted": "¡Comenzó a aprender tus patrones de comandos. ¡Presiona Tab para autocompletar workflows!",
+    "historyAnalyzing": "Analizando tu historial de comandos...",
+    "patternFound": "Nuevo patrón encontrado",
+    "predictedCommand": "Comando predicho",
+    "recordingMacro": "Grabando macro. Presiona Ctrl+C para detener.",
+    "macroSaved": "Macro guardada exitosamente",
+    "weeklyAnalysis": "Ejecutando análisis semanal...",
+    "optimizationSuggestion": "Sugerencia de optimización"
+  },
+  "errors": {
+    "noHistory": "No se encontró historial de comandos",
+    "failedToLoadDatabase": "Error al cargar la base de datos",
+    "invalidMacro": "Formato de macro inválido",
+    "recordingFailed": "Error al grabar macro"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "common": {
+    "welcome": "Welcome to Termind",
+    "goodbye": "Goodbye",
+    "error": "Error",
+    "success": "Success",
+    "loading": "Loading...",
+    "cancel": "Cancel"
+  },
+  "cli": {
+    "title": "Termind - Terminal with Long-term Memory",
+    "description": "Learn your command patterns and maximize productivity",
+    "usage": "Usage",
+    "commands": "Commands",
+    "options": "Options",
+    "examples": "Examples"
+  },
+  "commands": {
+    "learn": {
+      "name": "learn",
+      "description": "Start learning your command patterns and autocomplete workflows",
+      "help": "This command will monitor your history and learn your workflow patterns"
+    },
+    "predict": {
+      "name": "predict",
+      "description": "Predict the next command based on context",
+      "help": "Analyzes your recent commands and suggests the next one"
+    },
+    "macro": {
+      "name": "macro",
+      "description": "Record and manage command macros",
+      "help": "Record complex command sequences and replay them with dynamic parameters"
+    },
+    "suggest": {
+      "name": "suggest",
+      "description": "Get suggestions for optimizing your workflow",
+      "help": "Analyzes your .bash_history weekly and suggests optimizations"
+    },
+    "stats": {
+      "name": "stats",
+      "description": "View your command statistics",
+      "help": "Shows statistics about your command usage"
+    }
+  },
+  "messages": {
+    "learningStarted": "Started learning your command patterns. Press Tab to autocomplete workflows!",
+    "historyAnalyzing": "Analyzing your command history...",
+    "patternFound": "Found new pattern",
+    "predictedCommand": "Predicted command",
+    "recordingMacro": "Recording macro. Press Ctrl+C to stop.",
+    "macroSaved": "Macro saved successfully",
+    "weeklyAnalysis": "Running weekly analysis...",
+    "optimizationSuggestion": "Optimization suggestion"
+  },
+  "errors": {
+    "noHistory": "No command history found",
+    "failedToLoadDatabase": "Failed to load database",
+    "invalidMacro": "Invalid macro format",
+    "recordingFailed": "Failed to record macro"
+  }
+}
